@@ -1,0 +1,11 @@
+{
+  "skill": "improvement-review",
+  "test_cases": [
+    {"input": "review the project for useful improvements", "should_trigger": true},
+    {"input": "check cleanup candidates without deleting anything", "should_trigger": true},
+    {"input": "measure why opening the large log is slow", "should_trigger": true},
+    {"input": "just fix the bug", "should_trigger": false},
+    {"input": "implement the feature now", "should_trigger": false},
+    {"input": "write the docs", "should_trigger": false}
+  ]
+}

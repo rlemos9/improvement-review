@@ -1,0 +1,8 @@
+{
+  "skill": "improvement-review",
+  "test_cases": [
+    {"name": "required_files_present", "input": "validate skill structure", "assertions": ["CHANGELOG.md exists", "evals/evals.json has ≥3 cases", "evals/triggers.json has ≥3 cases"]},
+    {"name": "frontmatter_complete", "input": "read skill metadata", "assertions": ["type: workflow", "lifecycle: active"]},
+    {"name": "progressive_disclosure", "input": "/improvement-review help", "assertions": ["shows only help guide", "does not load full performance or cleanup steps"]}
+  ]
+}
